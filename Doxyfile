@@ -1,0 +1,17 @@
+# Doxygen configuration - run "make docs" (or "doxygen Doxyfile")
+PROJECT_NAME           = "Double-Slit Experiment"
+PROJECT_BRIEF          = "3D simulation of the wave-particle duality of light"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = README.md maths services gui tests
+FILE_PATTERNS          = *.c *.h *.md
+RECURSIVE              = YES
+USE_MDFILE_AS_MAINPAGE = README.md
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+OPTIMIZE_OUTPUT_FOR_C  = YES
+SOURCE_BROWSER         = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HAVE_DOT               = NO
+QUIET                  = YES
+WARN_IF_UNDOCUMENTED   = YES
